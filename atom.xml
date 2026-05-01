@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>Bingxuan Liu</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>http://example.com/</id>
+  <link href="http://example.com/" rel="alternate"/>
+  <link href="http://example.com/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, Bingxuan Liu</rights>
+  <subtitle>一些缓慢发生的变化</subtitle>
+  <title>LuckyFork's Blog</title>
+  <updated>2026-04-30T22:05:04.912Z</updated>
+  <entry>
+    <author>
+      <name>Bingxuan Liu</name>
+    </author>
+    <category term="Life" scheme="http://example.com/categories/Life/"/>
+    <category term="Blog" scheme="http://example.com/tags/Blog/"/>
+    <category term="Life" scheme="http://example.com/tags/Life/"/>
+    <content>
+      <![CDATA[<p>这是冰块小叉的第一篇博客！</p><p>突发奇想想创建一个小网站，说干就干，在此特别感谢G老师的鼎力相助，让我一个小时配好了这个属于自己小天地owo</p><p>接下来，我可能会在这里写这些内容：</p><ul><li>大模型开发及其他技术相关的学习笔记</li><li>一些观察人间的碎碎念</li><li>生活和自我成长记录</li><li>一些阶段性的反思</li></ul><p>种一棵树最好的时间是十年前，其次是现在～这个网站不会一开始就很完美，但它会慢慢变成一个更像“我”的地方～(o^^o)</p>]]>
+    </content>
+    <id>http://example.com/2026/04/30/BX-First-Blog/</id>
+    <link href="http://example.com/2026/04/30/BX-First-Blog/"/>
+    <published>2026-04-30T20:00:00.000Z</published>
+    <summary>
+      <![CDATA[<p>这是冰块小叉的第一篇博客！</p>
+<p>突发奇想想创建一个小网站，说干就干，在此特别感谢G老师的鼎力相助，让我一个小时配好了这个属于自己小天地owo</p>
+<p>接下来，我可能会在这里写这些内容：</p>
+<ul>
+<li>大模型开发及其他技术相关的学习笔记</li>]]>
+    </summary>
+    <title>冰块小叉的第一篇博客！</title>
+    <updated>2026-04-30T22:05:04.912Z</updated>
+  </entry>
+</feed>
